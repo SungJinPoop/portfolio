@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Landing page</title>
+    <style>
+        body {
+            text-align: center;
+        }
+
+        nav {
+            background-color: azure;
+            padding: 10px;
+        }
+
+        ul {
+            margin: 30px;
+            padding: 50px;
+            overflow: hidden;
+        }
+
+        li {
+            float: bottom;
+
+        }
+
+        li a {
+            display: block;
+        }
+
+        li a:hover {
+            background-color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="https://www.codingal.com/batches/fec33d52-3ef3-4e08-b901-c1ccde78ff06/classroom/">Home</a></li>
+            <li><a href="https://www.codingal.com/batches/fec33d52-3ef3-4e08-b901-c1ccde78ff06/classroom/">About</a>
+            </li>
+            <li><a href="https://www.codingal.com/batches/fec33d52-3ef3-4e08-b901-c1ccde78ff06/classroom/">Contact</a>
+            </li>
+        </ul>
+    </nav>
+    <h2>Interesting Information</h2>
+    <img src="https://tse2.mm.bing.net/th/id/OIP.BYvLn7GnS_4jDLe2WdbB6QHaJh?pid=Api&P=0&h=180" alt="heart" width="150"
+        height="250">
+    <button onclick="heart()">Read more!</button>
+    <p id="heart info"></p>
+    <img src="https://tse3.mm.bing.net/th/id/OIP.7EKfufrz6PwaGi4kGy3S0QHaIT?pid=Api&P=0&h=180" alt="lungs" width="200"
+        height="300">
+    <button onclick="lungs()">Read more!</button>
+    <p id="lungs info"></p>
+    <script>
+        function heart() {
+            document.getElementById("heart info").innerHTML = "The heart is a muscular organ found in humans and other animals. This organ pumps blood through the blood vessels.[1] The heart and blood vessels together make up the circulatory system"
+        }
+        function lungs() {
+            document.getElementById("lungs info").innerHTML = "The lungs are the primary organs of the respiratory system in many animals, including humans. In mammals and most other tetrapods, two lungs are located near the backbone on either side of the heart."
+        }
+    </script>
+</body>
+
+</html>
